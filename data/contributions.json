@@ -1,6 +1,6 @@
 {
  "user": "InnoxCodes",
- "updated": "2026-12-12T22:18:34Z",
+ "updated": "2026-12-13T21:46:22Z",
  "total": 422,
  "active_days": 55,
  "avg_per_active_day": 7.7,
@@ -73,41 +73,6 @@
   }
  ],
  "days": [
-  {
-   "date": "2025-12-07",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-08",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-09",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-10",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-11",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-12",
-   "count": 0,
-   "level": 0
-  },
-  {
-   "date": "2025-12-13",
-   "count": 0,
-   "level": 0
-  },
   {
    "date": "2025-12-14",
    "count": 0,
@@ -1927,6 +1892,11 @@
    "date": "2026-12-12",
    "count": 4,
    "level": 1
+  },
+  {
+   "date": "2026-12-13",
+   "count": 0,
+   "level": 0
   }
  ]
 }
